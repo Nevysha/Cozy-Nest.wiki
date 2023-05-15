@@ -1,5 +1,3 @@
-# How to Report a Bug on Github for Cozy Nest
-
 If you have found a bug in Cozy Nest, the best way to report it is by creating a new issue on the Cozy Nest Github repository. Here are the steps to report a bug on Github for Cozy Nest:
 
 1. **Create a new issue:** Click on the "Issues" tab in the Cozy Nest repository and then click the green "New issue" button. This will bring up a form where you can enter information about the bug.
